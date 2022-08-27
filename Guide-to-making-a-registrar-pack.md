@@ -1,3 +1,5 @@
+> Datapacks and Resourcepacks work in registrar packs under the folder data/assets
+
 So for example were gonna make a set of blocks/items for a modpack about belgium, so then i would get the folder structure `.minecraft/registrarpacks/belgium/registrar/belgium`
 
 Then we would want a new item called waffle and it should be a food so i make a new subfolder called item and make a new json file in there called `brussels_waffle.json` in that file we would add:
@@ -64,9 +66,9 @@ But ofc we want more! there are a couple of more things we can do il sum them up
 ## Help
 ### How do i specify the correct tools?
 Minecraft uses [tags](https://minecraft.fandom.com/wiki/Tag) for this; add the block to a tag of a tool ex. `mineable/pickaxe`
-(You add the tags in datapacks (datapacks work in registar packs under the folder data instead of registrar))
+(You add the tags in datapacks (datapacks and resourcepacks work in registrar packs under the folder data/assets instead of registrar))
 ### Recipes?
-Datapack recipes (datapacks work in registar packs under the folder data instead of registrar)
+Datapacks have recipes
 ### HELUP?!
 Ehmm make a issue on gh i might see it we don't have discord cus i couldn't be bothered
 
